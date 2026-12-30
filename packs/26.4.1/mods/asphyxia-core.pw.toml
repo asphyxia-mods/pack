@@ -1,0 +1,8 @@
+name = "asphyxia-core"
+filename = "asphyxia-core-1.0.1.jar"
+side = "client"
+
+[download]
+url = "https://github.com/asphyxiamywife/asphyxia-core/releases/download/v2/asphyxia-core-1.0.1.jar"
+hash-format = "sha256"
+hash = "60ce743095b423cf62c34577e1e9d7fd7fb39a0b4f9f09b291ae5dd7c1ced98f"

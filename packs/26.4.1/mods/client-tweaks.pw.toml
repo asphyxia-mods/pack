@@ -1,0 +1,13 @@
+name = "Client Tweaks"
+filename = "clienttweaks-fabric-26.4-26.4.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/vPNqo58Q/versions/jIdY0I1R/clienttweaks-fabric-26.4-26.4.0.1.jar"
+hash-format = "sha512"
+hash = "f64db627a495ba8134ab2f358447abfc52fbd5fc6f5679ec82df97ddfef4bf586873988c445a412cf42e716c96fc70d74f33e562fe4ec0ec1026f1c64580a34e"
+
+[update]
+[update.modrinth]
+mod-id = "vPNqo58Q"
+version = "jIdY0I1R"

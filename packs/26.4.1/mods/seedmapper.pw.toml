@@ -1,0 +1,13 @@
+name = "SeedMapper"
+filename = "seedmapper-2.40.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/C4GbEnuY/versions/3CUFRxBY/seedmapper-2.40.1.jar"
+hash-format = "sha512"
+hash = "8ff2bd26addc571cc91045574778a49a5f3527452825d7e785b2152000c0daee62f87ff6e1551e8bf93e6a2dda19bedf05d26953120e48039e550cc3a28e9fef"
+
+[update]
+[update.modrinth]
+mod-id = "C4GbEnuY"
+version = "3CUFRxBY"

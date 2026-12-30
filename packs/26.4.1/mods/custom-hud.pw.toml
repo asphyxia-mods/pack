@@ -1,0 +1,8 @@
+name = "CustomHUD (asphyxia fork)"
+filename = "custom_hud-4.1.2.8+26.4.1.jar"
+side = "client"
+
+[download]
+url = "https://github.com/asphyxiamywife/CustomHUD/releases/download/v4.1.2.8%2B26.4.1/custom_hud-4.1.2.8%2B26.4.1.jar"
+hash-format = "sha256"
+hash = "0499fb8c7105e3e959891ab6c637ccd22543866a6a9d0c0a76990a25dd490759"

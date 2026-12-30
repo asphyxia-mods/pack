@@ -1,0 +1,8 @@
+name = "TransformHandlers (asphyxia port)"
+filename = "transformhandlers-2.0.0-alpha.5+26.4-p2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/asphyxiamywife/TransformHandlers/releases/download/v2.0.0-alpha.5%2B26.4/transformhandlers-2.0.0-alpha.5%2B26.4-p2.jar"
+hash-format = "sha256"
+hash = "e13ba162bc6d49015d6e6989fff05b39cce0a6e9f6810d9b37faac7c8772f171"

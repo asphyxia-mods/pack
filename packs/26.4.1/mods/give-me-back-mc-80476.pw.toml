@@ -1,0 +1,13 @@
+name = "Give Me Back MC-80476"
+filename = "give_me_back_mc_80476-1.1.0+26.4-snapshot-7.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7Q8JaVjV/versions/nkcThiaT/give_me_back_mc_80476-1.1.0%2B26.4-snapshot-7.jar"
+hash-format = "sha512"
+hash = "16e930dfaa4b2a00a5b9de08973ad109fb1ad4a2ce0333398cc45c7e547a4c3cc21b0fa3246cffd54ca66e6ec149c510c79b70304f3c40fc18e497af3779bffa"
+
+[update]
+[update.modrinth]
+mod-id = "7Q8JaVjV"
+version = "nkcThiaT"

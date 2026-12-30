@@ -1,0 +1,13 @@
+name = "elytra pitch helper"
+filename = "elytrapitchhelper-fabric-3.0.1+26.4-alpha.5.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/CkpPw9cW/versions/N1HZWYow/elytrapitchhelper-fabric-3.0.1%2B26.4-alpha.5.jar"
+hash-format = "sha512"
+hash = "421417096763780af85f4288bd8513cca8e9c238ed2c3a129ef09a78b2cc25e32aa86ccd10d2d30bf95864e837c5d77a163c2503d0faec1906525a2c6f880db5"
+
+[update]
+[update.modrinth]
+mod-id = "CkpPw9cW"
+version = "N1HZWYow"

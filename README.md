@@ -6,6 +6,7 @@ installable `.mrpack`.
 
 ```
 packs/26.3/          Minecraft 26.3 pack (packwiz)
+packs/26.4.1/        Minecraft 26.4.1 pack, same layout
   pack.toml          pack version, Minecraft + Fabric versions
   mods/*.pw.toml     one file per mod: download URL + hash + update source
   forks.toml         which GitHub release assets the pack's forks/ports provide
@@ -42,7 +43,7 @@ Install packwiz (CI pins the same commit):
 go install github.com/packwiz/packwiz@170b22d78595
 ```
 
-All commands below run inside `packs/26.3/`.
+All commands below run inside a pack directory, e.g. `packs/26.4.1/`.
 
 ```sh
 packwiz mr add sodium                    # add a Modrinth mod (+ its dependencies)

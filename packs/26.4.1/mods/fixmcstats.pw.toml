@@ -1,0 +1,13 @@
+name = "FixMCStats"
+filename = "fix-mc-stats-fabric-26.4.1-2.7.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SQKipbkd/versions/b3PZcUct/fix-mc-stats-fabric-26.4.1-2.7.0.jar"
+hash-format = "sha512"
+hash = "14822fe25e1d2261c17c64dedfea12fd91ee25d4a8679c2fdd6f78d1811f92a7a21ff801db162b8e9ec45036833114236463179de306f309f16ed8e249285ff5"
+
+[update]
+[update.modrinth]
+mod-id = "SQKipbkd"
+version = "b3PZcUct"

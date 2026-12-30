@@ -1,0 +1,13 @@
+name = "Custom Crosshair Mod"
+filename = "custom-crosshair-mod-v1.6.10-fabric-mc26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/o1tyE5vJ/versions/TQkRXdB7/custom-crosshair-mod-v1.6.10-fabric-mc26.4.jar"
+hash-format = "sha512"
+hash = "95a6317dae9407686c20c5cef1f66336eb9b8ab74e89d086cb1cb60fd33dbcc8800fc80a74f968735104491fdc9909de5ebc212ca309a0081b0f242c179a6782"
+
+[update]
+[update.modrinth]
+mod-id = "o1tyE5vJ"
+version = "TQkRXdB7"

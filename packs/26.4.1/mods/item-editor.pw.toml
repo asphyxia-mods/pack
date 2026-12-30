@@ -1,0 +1,13 @@
+name = "Item Editor - Component & NBT"
+filename = "Item Editor-26.4-b29.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/FFDotM4D/versions/YuJ5xjHv/Item%20Editor-26.4-b29.jar"
+hash-format = "sha512"
+hash = "639fa7f5fbd706801e9b4478e0895625c52d41474c6c2e33e2668846b0aaf5cbf84cfd2613381ff5923307f2037c2676ca541f06eacfd1d551de4449d7f155cf"
+
+[update]
+[update.modrinth]
+mod-id = "FFDotM4D"
+version = "YuJ5xjHv"

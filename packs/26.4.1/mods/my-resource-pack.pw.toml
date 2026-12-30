@@ -1,0 +1,13 @@
+name = "My Resource Pack, My Choice"
+filename = "myresourcepack-1.2.13+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/PTj85Anz/versions/jdSmj6wE/myresourcepack-1.2.13%2B26.4.jar"
+hash-format = "sha512"
+hash = "50ea7bf66d4afa5b219e6412afd88e87242c023b683509cbf47aafc131d9167cadf834b0430ef83807cf715ddd5ac35ef510e921edbf2ba35bb9ccf6ecfec630"
+
+[update]
+[update.modrinth]
+mod-id = "PTj85Anz"
+version = "jdSmj6wE"

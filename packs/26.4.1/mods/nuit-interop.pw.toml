@@ -1,0 +1,13 @@
+name = "Nuit Interop"
+filename = "nuit-interop-fabric-1.0.2+mc26.4.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/HpdHOPOp/versions/JdCRaFdB/nuit-interop-fabric-1.0.2%2Bmc26.4.1.jar"
+hash-format = "sha512"
+hash = "08d8de0cd4b63eb45acb3350f9b73878b89eafbccf5f0dc8bf5d1453264b39f2bb830ad1e6943de16926a8923e29ec7afe0b92d7f30136956fc58b6659a76b7b"
+
+[update]
+[update.modrinth]
+mod-id = "HpdHOPOp"
+version = "JdCRaFdB"

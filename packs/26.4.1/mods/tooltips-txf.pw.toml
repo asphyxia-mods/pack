@@ -1,0 +1,13 @@
+name = "Tooltips TXF"
+filename = "tooltipstxf-26.4-1.0.8-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RJXFHzQ1/versions/1TTXAXPt/tooltipstxf-26.4-1.0.8-fabric.jar"
+hash-format = "sha512"
+hash = "6891e34eeece0576b86ac7f06c88f064d6aa32ac6a5573bf65ca684b114aa5caac4ffe55a94fce82b996bbff03ce07293369ec66b376f9a5b745a35853e06809"
+
+[update]
+[update.modrinth]
+mod-id = "RJXFHzQ1"
+version = "1TTXAXPt"

@@ -1,0 +1,8 @@
+name = "Inventory Tabs (asphyxia port)"
+filename = "inventory-tabs-1.4.3-a48b2+26.4-pre.1.jar"
+side = "client"
+
+[download]
+url = "https://github.com/asphyxiamywife/inventory-tabs/releases/download/v1.4.3-a48b2-26.4/inventory-tabs-1.4.3-a48b2%2B26.4-pre.1.jar"
+hash-format = "sha256"
+hash = "29d2d64a7c0723f750a10beade7ff3961e86b417bbd55466d874bf42813c4174"

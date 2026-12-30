@@ -1,0 +1,16 @@
+name = "asphyxia mods"
+author = "asphyxiamywife"
+version = "12.2.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "c76ea10a4a0ca4dc46a692657698d33f7ab73a9d33db119b6d883066f7070475"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4.1"
+
+[options]
+acceptable-game-versions = ["26.4"]

@@ -18,7 +18,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        pack: ["26.3"] # one entry per directory under packs/
+        pack: ["26.3", "26.4.1"] # one entry per directory under packs/
     defaults:
       run:
         working-directory: packs/${{ matrix.pack }}
@@ -74,7 +74,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        pack: ["26.3"]
+        pack: ["26.3", "26.4.1"]
         backend: [opengl, vulkan]
 
     steps:

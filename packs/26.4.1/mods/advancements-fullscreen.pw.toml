@@ -1,0 +1,13 @@
+name = "Advancements Fullscreen"
+filename = "advancements-fullscreen-2.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7BgsROit/versions/F0BV2Hxu/advancements-fullscreen-2.0.1.jar"
+hash-format = "sha512"
+hash = "b57b9551738c01d44815f61169f989aa50b34794e9fe9cf607b1e62cf4ed169eaac24c6465aee3184f7e0eb0bc1de576610b64fc9c37a1740c2729f25d035b60"
+
+[update]
+[update.modrinth]
+mod-id = "7BgsROit"
+version = "F0BV2Hxu"

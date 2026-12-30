@@ -1,0 +1,13 @@
+name = "Smooth Swapping"
+filename = "smooth_swapping-fabric-2.0.0+mc26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ydZic5r4/versions/ZVKXjiHB/smooth_swapping-fabric-2.0.0%2Bmc26.4.jar"
+hash-format = "sha512"
+hash = "07c695b9a36491709cb7be3efd66166c74bba6b3c24fcc8e0140f9b0fea8b6f5063bbe8131f0de2d37bcf8ef6ae7bc602b6667958935dc82a22edef57d1640b4"
+
+[update]
+[update.modrinth]
+mod-id = "ydZic5r4"
+version = "ZVKXjiHB"

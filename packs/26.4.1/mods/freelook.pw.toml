@@ -1,0 +1,13 @@
+name = "Freelook"
+filename = "freelook-1.4.5.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/g4pR0Fmy/versions/qYrXySyC/freelook-1.4.5.jar"
+hash-format = "sha512"
+hash = "f83a4b74c14373eff433e08c30d0c48930683e345d576d847298c9c57d0746235622b0ed5777c7c0f07876353d4830ab6e8b3f2e98220a6b375f8e22065ef843"
+
+[update]
+[update.modrinth]
+mod-id = "g4pR0Fmy"
+version = "qYrXySyC"

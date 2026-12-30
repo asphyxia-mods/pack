@@ -1,0 +1,13 @@
+name = "Better Block Entities"
+filename = "bbe-fabric-1.5.2+mc26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ONZm0H7Y/versions/WUTt7rgJ/bbe-fabric-1.5.2%2Bmc26.4.jar"
+hash-format = "sha512"
+hash = "7f068ec3545833551dad0699566f36cbad10e6812c8e3cccdbaec76e8b3dde33ba8c2bf6369bbd1926a69a0eb5e74428d25fbd6cec490e87ef4cea20e8e8df61"
+
+[update]
+[update.modrinth]
+mod-id = "ONZm0H7Y"
+version = "WUTt7rgJ"

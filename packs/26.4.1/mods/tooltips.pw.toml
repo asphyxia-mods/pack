@@ -1,0 +1,13 @@
+name = "Lumen Tooltips"
+filename = "lumen-tooltips-fabric-26.4-b9.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ay9TFvI5/versions/dRoWIak6/lumen-tooltips-fabric-26.4-b9.jar"
+hash-format = "sha512"
+hash = "c25480d24972b73acfc5f5795cb7dd23135df6009b114b40839ec4c5be717f7627fc9f1ca8aed6eda9e4e6f7828a865709c8772166f17b8edad2f6af81ba58a9"
+
+[update]
+[update.modrinth]
+mod-id = "ay9TFvI5"
+version = "dRoWIak6"

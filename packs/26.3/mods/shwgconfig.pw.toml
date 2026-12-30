@@ -1,0 +1,13 @@
+name = "Shwg Config"
+filename = "shwgconfig-fabric-0.3.1-alpha.1+mc26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/pWM8kTBg/versions/Ne4hOmhs/shwgconfig-fabric-0.3.1-alpha.1%2Bmc26.3.jar"
+hash-format = "sha512"
+hash = "85467ab69013588c8d4db0274fd9b7d425425f5ee95a03c03ff15cb3bd81469b440ee8b9c8a87d03c10d148bf4a79ccab14845518ce181138e1f8b42cef57b86"
+
+[update]
+[update.modrinth]
+mod-id = "pWM8kTBg"
+version = "Ne4hOmhs"

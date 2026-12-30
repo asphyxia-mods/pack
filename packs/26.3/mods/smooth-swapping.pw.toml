@@ -1,13 +1,13 @@
 name = "Smooth Swapping"
-filename = "smoothswapping-0.9.11-26.3-fabric.jar"
+filename = "smooth_swapping-fabric-2.0.0+mc26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/ydZic5r4/versions/TYYQn5Mn/smoothswapping-0.9.11-26.3-fabric.jar"
+url = "https://cdn.modrinth.com/data/ydZic5r4/versions/ANWDTdLg/smooth_swapping-fabric-2.0.0%2Bmc26.3.jar"
 hash-format = "sha512"
-hash = "bbff9cd78c1c566907b4ffa97d37d43d56eb96c6d58dc566a3954998a91a0cf708e014bd635eeda14e3956e9c3feb9ce34bbca1643a46aa1d7fbe4c88e3e80ee"
+hash = "e31f39b901c88d14fcdf2cb40752a4846d6ac9fe7c915844ecad6af6f8f0f3d6b3a4a91f6c3fa3ddf893eac71a7ff26bfb48a2b2971b8647ac5174df508f2057"
 
 [update]
 [update.modrinth]
 mod-id = "ydZic5r4"
-version = "TYYQn5Mn"
+version = "ANWDTdLg"

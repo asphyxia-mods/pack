@@ -277,8 +277,8 @@ file = "config/rrls.toml"
 hash = "e640a0284af42c946e5495440466beae329f32f9b7aa068a9d1d51559b9624f8"
 
 [[files]]
-file = "config/smoothswapping.json"
-hash = "b13fa6833d65987c862b870d1e1e0ac3e59872a8a29f8b28386befbfe18e497e"
+file = "config/smooth_swapping.json"
+hash = "8a09ad4d06b3cc6380351ced9ef0ef6edc6d15786b340f7f1b8cf2cdfe2cc16e"
 
 [[files]]
 file = "config/sodium-extra-options.json"
@@ -426,7 +426,7 @@ metafile = true
 
 [[files]]
 file = "mods/blur-plus.pw.toml"
-hash = "c3126752c92db3ec9c1a776e55ce280bdcff43589e54bf8f4b1e0b0d54a33e01"
+hash = "7d4d97d6c6b7b659da4f1a6d393d36a50a2d83894508a65a856c4bf59dd4397e"
 metafile = true
 
 [[files]]
@@ -765,13 +765,18 @@ hash = "62210af34910d26eaa694735f1c2555b303d0341df068710f0c86d6541283993"
 metafile = true
 
 [[files]]
+file = "mods/shwgconfig.pw.toml"
+hash = "d8a5fc5e599a1dbe52d0f46894755376580478240f3e4247cd76badf79d765d2"
+metafile = true
+
+[[files]]
 file = "mods/smooth-scrolling-refurbished.pw.toml"
 hash = "3e1bcae5a99c97e17b94e38cb94dc9fe7cc83dbce88a012f358b8aa96af74375"
 metafile = true
 
 [[files]]
 file = "mods/smooth-swapping.pw.toml"
-hash = "f5ae7a3c79400ff8903d8615a061cc872459de1eb60bab3d0ad0f2f37e50490f"
+hash = "54f375e58af3bf2748d29f3d03907f4efafe7984cc9e985f2e3a4e372d811655"
 metafile = true
 
 [[files]]

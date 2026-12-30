@@ -60,7 +60,7 @@
 "config/puzzle.json" = "puzzle"
 "config/resourcify.json" = "resourcify"
 "config/rrls.toml" = "rrls"
-"config/smoothswapping.json" = "smooth-swapping"
+"config/smooth_swapping.json" = "smooth-swapping"
 "config/sodium-extra-options.json" = "sodium-extra"
 "config/sodium-extra.properties" = "sodium-extra"
 "config/sodium-mixins.properties" = "sodium"

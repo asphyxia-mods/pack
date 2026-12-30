@@ -159,7 +159,9 @@ def main() -> None:
             ["portablemc", "--main-dir", shared / "mc", "start", f"fabric:{mc}:{loader}",
              "--mc-dir", instance, "-u", PLAYER, "--join-server", "127.0.0.1",
              "--join-server-port", str(PORT), "--resolution", "1280x720",
-             "--jvm-arg=-Xmx4G"],
+             "--jvm-arg=-Xmx4G",
+             # Since 26.4 the game skips software Vulkan devices such as lavapipe without this.
+             "--jvm-arg=-Drenderpearl.vulkan.allowcpudevice=true"],
             stdout=open(client_log, "w"), stderr=subprocess.STDOUT, start_new_session=True,
             # SDL's GLX path finds no usable visual on Xvfb; EGL works with Mesa.
             env={**os.environ, "SDL_VIDEO_FORCE_EGL": "1"},

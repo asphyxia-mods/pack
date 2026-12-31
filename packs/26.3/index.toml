@@ -485,6 +485,11 @@ hash = "2fa46b8df6c6de59e8d793d1f3fe6de20f590ad8711b826a2a981680bc9aceb3"
 metafile = true
 
 [[files]]
+file = "mods/cubes-without-borders.pw.toml"
+hash = "71379c640b8f8ee63663951ad8144206c330bdb5c6864db8b28c84fd8bee1c09"
+metafile = true
+
+[[files]]
 file = "mods/custom-crosshair-mod.pw.toml"
 hash = "055d54ffc4e89ac632b68764d0b80720c896c9e08a90f31381ce492d5b14818a"
 metafile = true
@@ -507,6 +512,11 @@ metafile = true
 [[files]]
 file = "mods/e4mc.pw.toml"
 hash = "59f646cc54f1287f331e3156612908b5a45804762b09453522044e38f498ec3e"
+metafile = true
+
+[[files]]
+file = "mods/eclipses-tweakeroo-additions.pw.toml"
+hash = "9c09e18c8342fb4b2f1d5eb583b245c1b169f57e7762f9e7939899e6e81a21bc"
 metafile = true
 
 [[files]]
@@ -627,6 +637,11 @@ metafile = true
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
 hash = "1bcd8fa2d0c2c3390361736420236c2a5331002ae36bb5cba5a062b8708b5ee9"
+metafile = true
+
+[[files]]
+file = "mods/language-reload.pw.toml"
+hash = "4cedced44c8763e3bfa60458f895d623da405e61d17cb22f9e6adc559cffcfc3"
 metafile = true
 
 [[files]]
@@ -832,6 +847,11 @@ metafile = true
 [[files]]
 file = "mods/tweakeroo.pw.toml"
 hash = "c981452e48f756282f7f21dc5794aedbd8c6649fcad471126711a6e8982d50b8"
+metafile = true
+
+[[files]]
+file = "mods/viafabricplus-bedrock.pw.toml"
+hash = "0e1d5bbd2aba2102a020144993fcfd680f9c6547cfced8a97050cbb5a2888fe8"
 metafile = true
 
 [[files]]

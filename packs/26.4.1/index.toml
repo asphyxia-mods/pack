@@ -481,6 +481,11 @@ hash = "472743ec60998cd7d13f2fad15bcb9666aa5adef139e3345c905f039fdbcc620"
 metafile = true
 
 [[files]]
+file = "mods/cubes-without-borders.pw.toml"
+hash = "71379c640b8f8ee63663951ad8144206c330bdb5c6864db8b28c84fd8bee1c09"
+metafile = true
+
+[[files]]
 file = "mods/custom-crosshair-mod.pw.toml"
 hash = "71d37ffc3f45424cd085207936bdc6b033d9352ad10f488c1719f9890b57d221"
 metafile = true
@@ -813,6 +818,11 @@ metafile = true
 [[files]]
 file = "mods/tweakeroo.pw.toml"
 hash = "02edef07502934646b54ca4b805bb2719681888dc73947b0ddd660e6596173ec"
+metafile = true
+
+[[files]]
+file = "mods/viafabricplus-bedrock.pw.toml"
+hash = "bff2344169ed0e0a3ff01d01228b93854d7f4b6df9e0f9d55a5d5df4a4005a4a"
 metafile = true
 
 [[files]]

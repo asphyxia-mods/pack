@@ -3,7 +3,7 @@ ao:true
 biomeBlendRadius:2
 chunkSectionFadeInTime:0.75
 cutoutLeaves:true
-enableVsync:false
+enableVsync:true
 entityDistanceScaling:1.0
 entityShadows:true
 forceUnicodeFont:false
@@ -13,7 +13,7 @@ fovEffectScale:1.0
 darknessEffectScale:0.3291531415052817
 glintSpeed:0.5
 glintStrength:1.0
-preferredGraphicsBackend:"default"
+preferredGraphicsBackend:"vulkan"
 graphicsPreset:"custom"
 prioritizeChunkUpdates:0
 fullscreen:false

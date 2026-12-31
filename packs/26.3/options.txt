@@ -23,7 +23,7 @@ guiScale:2
 debugGuiScale:0
 maxAnisotropyBit:2
 textureFiltering:0
-maxFps:70
+maxFps:260
 improvedTransparency:false
 inactivityFpsLimit:"minimized"
 mipmapLevels:4
